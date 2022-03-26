@@ -1,1 +1,16 @@
 # List4Me:  Um programa executável que permite a gestão de atividades em diferentes contextos
+
+Você já tentou organizar suas tarefas do dia a dia? Isso vem se tornando um desafio cada vez maior, pois, com o crescimento do home office na atualidade, muitos aplicativos web/mobile, focados em gestão de tarefas pessoais, não se adaptaram ao workflow de um profissional atual. tendo isso em mente, o objetivo inicial do desenvolvimento foi conseguir responder a seguinte pergunta: "O que torna uma to-do list realmente funcional?"
+
+## Uma to-do list funcional
+Segundo David Allen, criador do Getting Things Done (um método de gerenciamento de tempo), a ideia de gerir atividades tem que funcionar de uma forma que o usuário tenha fácil acesso em vários momentos do dia. O própro David Allen diz que prefere usar um simples arquivo de texto para organizar todas as suas tarefas do dia, isso funciona de uma maneira muito simples e intuitiva, o usuário não precisa de uma conexão com a internet ou executar muitos passos para gerenciar suas atividades.
+
+Ainda pesquisando sobre David Allen, encontrei uma parte muito importante para o desenvolvimento da minha solução, onde o autor afirma que uma to-do list deve sempre conter atividades curtas, facilmente executáveis no mesmo dia da criação, categorizadas por prioridade. Além disso, o autor ainda complementa, dizendo que a prioridade de uma pessoa muda de acordo com o contexto em que ela está inserida. 
+
+Após algumas pesquisas, consegui listar algumas características que tornam um gestor de tarefas funcional, são elas: 
+
+- Fácil acesso, de maneira que o usuário possa revisar constantemente sua Todo list
+- Separar contextos e atividades
+- Não frustrar o usuário
+- Prioridades com base em contextos
+- Promover metas possíveis
