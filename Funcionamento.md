@@ -1,4 +1,6 @@
 ### Primeiro acesso?
+Sempre que o usuário executa o List4Me, uma função de verificação é ativada, essa função basicamente identifica se o usuário é novo (primeiro acesso) ou não, mas como? 
+O list4me trabalha com uma base de dados local, então para funcionar corretamente, o programa cria o seguinte diretório: `~/Documents/List4Me` e dentro desse diretório, cria o arquivo `data.json`. Se esse diretório não existir na máquina do usuário, significa que trata-se de um primeiro acesso, então o software cria esse diretório e já registra a primeira tarefa do usuário, caso contrário, o software identifica que não é um primeiro acesso e segue o fluxo normal de usabilidade.
 
 ### Menu
 O menu serve, basicamente, para o usuário escolher qual ação que o software deve executar, no menu do list4me existem as seguintes opções: 
