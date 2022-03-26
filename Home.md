@@ -26,4 +26,5 @@ Após algumas pesquisas, consegui listar algumas características que tornam um 
 - Prioridades com base em contextos
 - Promover metas possíveis
 
-_Confira o tópico "funcionamento" para entender sobre como o list4me funciona :)_
+## Sugestões de leitura
+- _Confira o tópico ["funcionamento"](https://github.com/yago-marques/list4me/wiki/Funcionamento) para entender sobre como o list4me funciona_
