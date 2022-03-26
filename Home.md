@@ -1,7 +1,7 @@
 # List4Me:  Um programa executável que permite a gestão de atividades em diferentes contextos
 
 ## Sobre o projeto
-Esse é um projeto de um app CLI(command-line interface), onde todo o processo de desenvolvimento foi feito baseado na metodologia CBL(Challenge Based Learning)
+Esse é um projeto de um app CLI (command-line interface), onde todo o processo de desenvolvimento foi feito baseado na metodologia CBL (Challenge Based Learning)
 
 ![](https://miro.medium.com/max/600/1*jHwwDW7da7SpeR27GqOceA.png)
 
