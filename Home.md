@@ -27,5 +27,7 @@ Após algumas pesquisas, consegui listar algumas características que tornam um 
 - Prioridades com base em contextos
 - Promover metas possíveis
 
+Depois de definir esses principais pontos, o meu desafio foi materializar essas funções em um CLI app usando Swift, linguagem de programação da apple.
+
 ## Sugestões de leitura
 - _Confira o tópico ["funcionamento"](https://github.com/yago-marques/list4me/wiki/Funcionamento) para entender sobre como o list4me funciona_
