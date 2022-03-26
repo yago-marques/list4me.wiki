@@ -31,4 +31,4 @@ Depois de definir esses principais pontos, o meu desafio foi materializar essas 
 
 ## Sugestões de leitura
 - _Confira o tópico ["funcionamento"](https://github.com/yago-marques/list4me/wiki/Funcionamento) para entender sobre como o list4me funciona_
-- _Confira o tópico ["Estrutura do código"](https://github.com/yago-marques/list4me/wiki/Estrutura-do-c%C3%B3digo) para entender sobre como o list4me funciona_
+- _Confira o tópico ["Estrutura do código"](https://github.com/yago-marques/list4me/wiki/Estrutura-do-c%C3%B3digo) para entender sobre como o código do list4me está estruturado_
