@@ -1,5 +1,0 @@
-### Requisitos
-
-### Download
-
-### Uso
